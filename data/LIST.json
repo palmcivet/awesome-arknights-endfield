@@ -1801,5 +1801,29 @@
     "addedAt": "2026-11-07",
     "openSource": true,
     "license": "MIT License"
+  },
+  {
+    "name": "quicksilver2000/si-bot",
+    "description": {
+      "en-US": "A lightweight QQ Official Bot (API v2 WebSocket) for Arknights: Endfield built for ARM64 NAS Docker deployment, featuring Skland auto check-in & status/roster/spaceship/monument cards, QR-scan & one-click gacha sync, Warfarin Wiki & EndfieldData lookup with real essence farming locations, AIC production planner, and circuit puzzle solver.",
+      "zh-CN": "基于 QQ 官方机器人 API v2（WebSocket）构建的轻量级《明日方舟：终末地》多功能机器人，面向家用 ARM64 NAS Docker 部署，集成森空岛自动签到与理智/面板/帝江号/影拓丰碑查询、扫码及免扫码寻访记录同步分析、华法琳 Wiki 与 EndfieldData 百科及基质刷取匹配、AIC 产线配平与电路拼图求解。"
+    },
+    "repository": "https://github.com/quicksilver2000/si-bot",
+    "author": {
+      "name": "quicksilver2000",
+      "url": "https://github.com/quicksilver2000"
+    },
+    "category": "Game Utilities",
+    "tags": [
+      "Bot",
+      "Wiki",
+      "Gacha",
+      "Factory",
+      "Puzzle"
+    ],
+    "id": 73,
+    "addedAt": "2026-12-05",
+    "openSource": true,
+    "license": "GNU General Public License v3.0"
   }
 ]
