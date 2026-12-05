@@ -236,6 +236,10 @@
 - [RoLingG/endfield-gacha-app](https://github.com/RoLingG/endfield-gacha-app)
   - A local desktop gacha history analyzer for Arknights: Endfield, built with Wails, supporting official and Bilibili servers with privacy-first local data storage.
 
+- [shixincro/endfield-gacha-rating](https://github.com/shixincro/endfield-gacha-rating)
+  - [Home Page](https://shixincro.top/)
+  - A local gacha rating tool for Arknights: Endfield that recognizes Xiaoheihe pull screenshots or imports TXT/JSON records, scores six luck dimensions, estimates planning loss, and supports ledger corrections. The browser and Windows portable versions keep records on the user's machine.
+
 ## Game Utilities
 
 - [Mapleawaa/Hypergryph-Endfield-UID-Checker](https://github.com/Mapleawaa/Hypergryph-Endfield-UID-Checker)
@@ -286,6 +290,9 @@
 - [Logical-Byte/open-endfield-assistant](https://github.com/Logical-Byte/open-endfield-assistant)
   - [Home Page](https://ef.yituliu.cn/resources/oea)
   - A free Windows desktop assistant for Arknights: Endfield that scans the in-game archive, syncs collection progress to the OEM map, and auto-draws Arena of Games until a chosen hand is reached.
+
+- [quicksilver2000/si-bot](https://github.com/quicksilver2000/si-bot)
+  - A lightweight QQ Official Bot (API v2 WebSocket) for Arknights: Endfield built for ARM64 NAS Docker deployment, featuring Skland auto check-in & status/roster/spaceship/monument cards, QR-scan & one-click gacha sync, Warfarin Wiki & EndfieldData lookup with real essence farming locations, AIC production planner, and circuit puzzle solver.
 
 ## Games & Mods
 

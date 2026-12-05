@@ -24,7 +24,7 @@
   </a>
 
   <!-- BADGE_COUNT_START -->
-  <img src="https://img.shields.io/badge/Projects-72-blue" alt="Projects" />
+  <img src="https://img.shields.io/badge/Projects-74-blue" alt="Projects" />
   <!-- BADGE_COUNT_END -->
 </p>
 
@@ -54,12 +54,6 @@ If you are looking for content related to [Arknights](https://ak.hypergryph.com/
 ## Recent Updates
 
 <!-- RECENT_START -->
-- [ZipField/zipliner-client](https://github.com/ZipField/zipliner-client)
-  - A cross-platform companion for the Zipliner zipline planner that shows live Arknights: Endfield coordinates via Skland and collects zipline positions on Windows, Android, and Linux.
-
-- [QinAnze/zmd-charge](https://github.com/QinAnze/zmd-charge)
-  - A Windows battery HUD styled after Arknights: Endfield that pops a Dynamic Island-style capsule from the top of the screen when the charger is plugged or unplugged, showing charge in mWh and percent with low-battery and full-charge alerts.
-
 - [ymh0000123/dsh-theme-endfield](https://github.com/ymh0000123/dsh-theme-endfield)
   - A DeepSeek Harness web theme plugin styled after the official Arknights: Endfield site, with cream paper, ink-black type, signal-yellow accents, and a sharp-cornered industrial layout.
 
@@ -70,6 +64,13 @@ If you are looking for content related to [Arknights](https://ak.hypergryph.com/
 - [rwynx/RWX-Baker](https://github.com/rwynx/RWX-Baker)
   - [Home Page](https://baker.rwyn.app/)
   - A client-side recreation of the Arknights: Endfield Baker app for composing single and group chats, stickers, reactions, and mission events, with tablet, phone, and terminal views plus PNG export.
+
+- [quicksilver2000/si-bot](https://github.com/quicksilver2000/si-bot)
+  - A lightweight QQ Official Bot (API v2 WebSocket) for Arknights: Endfield built for ARM64 NAS Docker deployment, featuring Skland auto check-in & status/roster/spaceship/monument cards, QR-scan & one-click gacha sync, Warfarin Wiki & EndfieldData lookup with real essence farming locations, AIC production planner, and circuit puzzle solver.
+
+- [shixincro/endfield-gacha-rating](https://github.com/shixincro/endfield-gacha-rating)
+  - [Home Page](https://shixincro.top/)
+  - A local gacha rating tool for Arknights: Endfield that recognizes Xiaoheihe pull screenshots or imports TXT/JSON records, scores six luck dimensions, estimates planning loss, and supports ledger corrections. The browser and Windows portable versions keep records on the user's machine.
 <!-- RECENT_END -->
 
 More projects can be found in the [LIST.md](./LIST.md).

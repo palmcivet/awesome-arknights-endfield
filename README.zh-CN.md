@@ -24,7 +24,7 @@
   </a>
 
   <!-- BADGE_COUNT_START -->
-  <img src="https://img.shields.io/badge/Projects-72-blue" alt="Projects" />
+  <img src="https://img.shields.io/badge/Projects-74-blue" alt="Projects" />
   <!-- BADGE_COUNT_END -->
 </p>
 
@@ -55,12 +55,6 @@
 ## 最近更新
 
 <!-- RECENT_START -->
-- [ZipField/zipliner-client](https://github.com/ZipField/zipliner-client)
-  - Zipliner 滑索规划的跨平台辅助工具，通过森空岛实时显示《明日方舟：终末地》角色坐标，并在 Windows、Android 与 Linux 上采集滑索位置。
-
-- [QinAnze/zmd-charge](https://github.com/QinAnze/zmd-charge)
-  - 仿《明日方舟：终末地》工业风的 Windows 电量 HUD，插拔充电器时从屏幕顶部弹出灵动岛式胶囊，显示剩余电量（mWh 与百分比），并支持低电量与充满提醒。
-
 - [ymh0000123/dsh-theme-endfield](https://github.com/ymh0000123/dsh-theme-endfield)
   - 参考《明日方舟：终末地》官网的 DeepSeek Harness Web 主题插件，采用奶油纸底、墨黑文字、信号黄强调与全直角工业编辑风。
 
@@ -71,6 +65,13 @@
 - [rwynx/RWX-Baker](https://github.com/rwynx/RWX-Baker)
   - [主页](https://baker.rwyn.app/)
   - 浏览器本地复刻《明日方舟：终末地》Baker，可编排单聊与群聊、贴纸、表情回应和任务事件，支持平板、手机与终端视图，并导出 PNG。
+
+- [quicksilver2000/si-bot](https://github.com/quicksilver2000/si-bot)
+  - 基于 QQ 官方机器人 API v2（WebSocket）构建的轻量级《明日方舟：终末地》多功能机器人，面向家用 ARM64 NAS Docker 部署，集成森空岛自动签到与理智/面板/帝江号/影拓丰碑查询、扫码及免扫码寻访记录同步分析、华法琳 Wiki 与 EndfieldData 百科及基质刷取匹配、AIC 产线配平与电路拼图求解。
+
+- [shixincro/endfield-gacha-rating](https://github.com/shixincro/endfield-gacha-rating)
+  - [主页](https://shixincro.top/)
+  - 《明日方舟：终末地》本地抽卡评分工具，可识别小黑盒抽卡截图或导入 TXT / JSON 记录，计算六维欧非与规划亏损，并支持账本修正；浏览器版与 Windows 便携版均在本机保存记录。
 <!-- RECENT_END -->
 
 更多项目请参阅 [LIST.zh-CN.md](./LIST.zh-CN.md)。

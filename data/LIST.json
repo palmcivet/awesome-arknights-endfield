@@ -1825,5 +1825,33 @@
     "addedAt": "2026-12-05",
     "openSource": true,
     "license": "GNU General Public License v3.0"
+  },
+  {
+    "name": "shixincro/endfield-gacha-rating",
+    "description": {
+      "en-US": "A local gacha rating tool for Arknights: Endfield that recognizes Xiaoheihe pull screenshots or imports TXT/JSON records, scores six luck dimensions, estimates planning loss, and supports ledger corrections. The browser and Windows portable versions keep records on the user's machine.",
+      "zh-CN": "《明日方舟：终末地》本地抽卡评分工具，可识别小黑盒抽卡截图或导入 TXT / JSON 记录，计算六维欧非与规划亏损，并支持账本修正；浏览器版与 Windows 便携版均在本机保存记录。"
+    },
+    "repository": "https://github.com/shixincro/endfield-gacha-rating",
+    "website": [
+      {
+        "provider": "Custom",
+        "url": "https://shixincro.top/"
+      }
+    ],
+    "author": {
+      "name": "shixincro",
+      "url": "https://github.com/shixincro"
+    },
+    "category": "Gacha",
+    "tags": [
+      "Calculator",
+      "Gacha",
+      "Tracker"
+    ],
+    "id": 74,
+    "addedAt": "2026-12-05",
+    "openSource": true,
+    "license": "MIT License"
   }
 ]

@@ -236,6 +236,10 @@
 - [RoLingG/endfield-gacha-app](https://github.com/RoLingG/endfield-gacha-app)
   - 基于 Wails 的《明日方舟：终末地》本地桌面端寻访记录分析工具，支持官服/B服，数据完全本地存储。
 
+- [shixincro/endfield-gacha-rating](https://github.com/shixincro/endfield-gacha-rating)
+  - [主页](https://shixincro.top/)
+  - 《明日方舟：终末地》本地抽卡评分工具，可识别小黑盒抽卡截图或导入 TXT / JSON 记录，计算六维欧非与规划亏损，并支持账本修正；浏览器版与 Windows 便携版均在本机保存记录。
+
 ## 游戏工具
 
 - [Mapleawaa/Hypergryph-Endfield-UID-Checker](https://github.com/Mapleawaa/Hypergryph-Endfield-UID-Checker)
@@ -286,6 +290,9 @@
 - [Logical-Byte/open-endfield-assistant](https://github.com/Logical-Byte/open-endfield-assistant)
   - [主页](https://ef.yituliu.cn/resources/oea)
   - 开源免费的 Windows 终末地小助手，一键识别档案库并同步到终末地地图集（OEM），并支持百趣演武自动抽牌，直到抽到目标牌型。
+
+- [quicksilver2000/si-bot](https://github.com/quicksilver2000/si-bot)
+  - 基于 QQ 官方机器人 API v2（WebSocket）构建的轻量级《明日方舟：终末地》多功能机器人，面向家用 ARM64 NAS Docker 部署，集成森空岛自动签到与理智/面板/帝江号/影拓丰碑查询、扫码及免扫码寻访记录同步分析、华法琳 Wiki 与 EndfieldData 百科及基质刷取匹配、AIC 产线配平与电路拼图求解。
 
 ## 游戏与模组
 
